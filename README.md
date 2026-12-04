@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> This repository is archived. `built_value`, `built_value_generator`,
+> `built_value_test` and `built_collection` now live in
+> [dart-lang/build](https://github.com/dart-lang/build/tree/master/built_types)
+> under `built_types/`. Please file new issues and pull requests there.
+
 [![Build](https://github.com/google/built_value.dart/actions/workflows/build.yaml/badge.svg)](https://github.com/google/built_value.dart/actions/workflows/build.yaml)
 
 ## Built Values for Dart - Introduction
